@@ -353,7 +353,7 @@ class OpenAIImagesImageClient:
             mime_type, data = cls._decode_data_url(str(image_url or ""))
             files.append(
                 (
-                    "image",
+                    "image[]",
                     f"image-{index}{cls._extension_for_mime_type(mime_type)}",
                     mime_type,
                     data,
